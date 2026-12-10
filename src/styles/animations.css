@@ -1,0 +1,377 @@
+/* Custom Keyframe Animations for Luxury Islamic Wedding */
+
+@keyframes floatPetal {
+  0% {
+    transform: translateY(-20px) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(105vh) translateX(60px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes envelopeFlapOpen {
+  0% {
+    transform: rotateX(0deg);
+    transform-origin: top;
+  }
+  100% {
+    transform: rotateX(180deg);
+    transform-origin: top;
+  }
+}
+
+@keyframes letterSlideUp {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50px);
+  }
+}
+
+@keyframes waxSealPop {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 4px 15px rgba(107, 15, 29, 0.4);
+  }
+  50% {
+    transform: scale(1.15);
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.7);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes goldShine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes bismillahGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.35));
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(212, 175, 55, 0.75));
+  }
+}
+
+/* Gentle Floating Animations for Scrapbook Polaroids */
+@keyframes floatPolaroid1 {
+  0%, 100% {
+    transform: translateY(0px) rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(-2deg);
+  }
+}
+
+@keyframes floatPolaroid2 {
+  0%, 100% {
+    transform: translateY(0px) rotate(4deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(6deg);
+  }
+}
+
+@keyframes floatPolaroid3 {
+  0%, 100% {
+    transform: translateY(0px) rotate(3deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg);
+  }
+}
+
+@keyframes floatPolaroid4 {
+  0%, 100% {
+    transform: translateY(0px) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-11px) rotate(-5deg);
+  }
+}
+
+@keyframes floatPolaroid5 {
+  0%, 100% {
+    transform: translateY(0px) rotate(5deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(3deg);
+  }
+}
+
+.animate-petal {
+  animation: floatPetal linear infinite;
+}
+
+.animate-envelope-flap {
+  animation: envelopeFlapOpen 0.9s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.animate-wax-pop {
+  animation: waxSealPop 0.8s ease-in-out infinite alternate;
+}
+
+.animate-bismillah-glow {
+  animation: bismillahGlow 4s ease-in-out infinite;
+}
+
+.animate-polaroid-1 {
+  animation: floatPolaroid1 7s ease-in-out infinite;
+}
+
+.animate-polaroid-2 {
+  animation: floatPolaroid2 8s ease-in-out infinite 1.5s;
+}
+
+.animate-polaroid-3 {
+  animation: floatPolaroid3 6.5s ease-in-out infinite 0.8s;
+}
+
+.animate-polaroid-4 {
+  animation: floatPolaroid4 7.5s ease-in-out infinite 2.2s;
+}
+
+.animate-polaroid-5 {
+  animation: floatPolaroid5 6s ease-in-out infinite 3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-petal,
+  .animate-polaroid-1,
+  .animate-polaroid-2,
+  .animate-polaroid-3,
+  .animate-polaroid-4,
+  .animate-polaroid-5 {
+    animation: none !important;
+  }
+}
+
+/* ==========================================================================
+   Creative Luxury Animations for Couple Walking & Royal Wedding Experience
+   ========================================================================== */
+
+/* 1. Cinematic Ken Burns Ambient Zoom & Pan for Background */
+@keyframes kenBurnsWalk {
+  0% {
+    transform: scale(1.02) translate(0%, 0%);
+  }
+  50% {
+    transform: scale(1.10) translate(-1.5%, -1%);
+  }
+  100% {
+    transform: scale(1.02) translate(0%, 0%);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsWalk 28s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+/* 2. Floating Stardust / Noor Sparkles */
+@keyframes stardustRise {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-80px) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.animate-stardust-1 {
+  animation: stardustRise 6s ease-in-out infinite;
+}
+.animate-stardust-2 {
+  animation: stardustRise 8s ease-in-out infinite 2s;
+}
+.animate-stardust-3 {
+  animation: stardustRise 7s ease-in-out infinite 3.5s;
+}
+.animate-stardust-4 {
+  animation: stardustRise 9s ease-in-out infinite 1s;
+}
+.animate-stardust-5 {
+  animation: stardustRise 7.5s ease-in-out infinite 4.5s;
+}
+
+/* 3. Luminous Golden Noor Light Sweep across the background */
+@keyframes noorLightSweep {
+  0% {
+    opacity: 0.25;
+    transform: rotate(-15deg) translateX(-60%);
+  }
+  50% {
+    opacity: 0.55;
+    transform: rotate(-15deg) translateX(40%);
+  }
+  100% {
+    opacity: 0.25;
+    transform: rotate(-15deg) translateX(120%);
+  }
+}
+
+.animate-noor-sweep {
+  animation: noorLightSweep 16s ease-in-out infinite;
+}
+
+/* 4. Weightless Floating Luxury Hero Card */
+@keyframes floatHeroCard {
+  0%, 100% {
+    transform: translateY(0px);
+    box-shadow: 0 25px 60px -15px rgba(45, 8, 16, 0.25), 0 0 30px rgba(212, 175, 55, 0.2);
+  }
+  50% {
+    transform: translateY(-8px);
+    box-shadow: 0 35px 75px -15px rgba(45, 8, 16, 0.32), 0 0 45px rgba(212, 175, 55, 0.35);
+  }
+}
+
+.animate-float-card {
+  animation: floatHeroCard 8s ease-in-out infinite;
+  will-change: transform, box-shadow;
+}
+
+/* 5. Liquid Royal Gold Text Shimmer */
+@keyframes royalGoldShine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.animate-gold-shine {
+  background: linear-gradient(
+    110deg,
+    #3b0813 0%,
+    #5c0d1e 20%,
+    #D4AF37 40%,
+    #FFF8DC 50%,
+    #D4AF37 60%,
+    #5c0d1e 80%,
+    #3b0813 100%
+  );
+  background-size: 250% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: royalGoldShine 6s linear infinite;
+}
+
+/* 6. Glowing Heartbeat Ampersand */
+@keyframes pulseHeartbeat {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 4px rgba(212, 175, 55, 0.4));
+  }
+  50% {
+    transform: scale(1.12);
+    filter: drop-shadow(0 0 14px rgba(212, 175, 55, 0.85));
+  }
+}
+
+.animate-ampersand-pulse {
+  animation: pulseHeartbeat 3.2s ease-in-out infinite;
+  display: inline-block;
+}
+
+/* 7. Animated Golden Foil Border Glow */
+@keyframes goldBorderGlow {
+  0%, 100% {
+    border-color: rgba(212, 175, 55, 0.65);
+    box-shadow: inset 0 0 15px rgba(212, 175, 55, 0.15), 0 0 20px rgba(212, 175, 55, 0.15);
+  }
+  50% {
+    border-color: rgba(245, 230, 179, 0.95);
+    box-shadow: inset 0 0 25px rgba(212, 175, 55, 0.35), 0 0 35px rgba(212, 175, 55, 0.35);
+  }
+}
+
+.animate-gold-border {
+  animation: goldBorderGlow 5s ease-in-out infinite;
+}
+
+/* 8. Animated Glowing Date Banner & Shimmer */
+@keyframes dateGlowPulse {
+  0%, 100% {
+    box-shadow: 0 0 14px rgba(212, 175, 55, 0.35), 0 4px 18px rgba(54, 5, 12, 0.3);
+    border-color: rgba(212, 175, 55, 0.7);
+    transform: translateY(0);
+  }
+  50% {
+    box-shadow: 0 0 28px rgba(212, 175, 55, 0.7), 0 8px 28px rgba(54, 5, 12, 0.45);
+    border-color: rgba(255, 235, 170, 0.95);
+    transform: translateY(-2px);
+  }
+}
+
+.animate-date-badge {
+  animation: dateGlowPulse 4s ease-in-out infinite;
+  will-change: transform, box-shadow;
+}
+
+@keyframes dateTextGleam {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.animate-date-gleam {
+  background: linear-gradient(
+    90deg,
+    #FDF6E2 0%,
+    #FFFDF9 25%,
+    #E5C568 50%,
+    #FFFDF9 75%,
+    #FDF6E2 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: dateTextGleam 4.5s linear infinite;
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(
+    90deg,
+    #D4AF37 0%,
+    #FFF2B2 25%,
+    #D4AF37 50%,
+    #AA8329 75%,
+    #D4AF37 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: goldShine 4s linear infinite;
+}

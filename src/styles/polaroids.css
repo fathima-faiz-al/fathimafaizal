@@ -1,0 +1,284 @@
+/* ==========================================================================
+   Royal Islamic Wedding Invitation - Polaroid Scrapbook Styling
+   ========================================================================== */
+
+/* Scrapbook Paper & Authentic Polaroid Frame */
+.polaroid-frame {
+  background-color: #FFFDF9;
+  border-radius: 2px;
+  border: 1px solid rgba(229, 225, 216, 0.95);
+  box-shadow: 
+    0 10px 25px -4px rgba(45, 8, 16, 0.16),
+    0 4px 10px -2px rgba(212, 175, 55, 0.14),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+  transition: transform 0.35s cubic-bezier(0.2, 0, 0, 1),
+              box-shadow 0.35s cubic-bezier(0.2, 0, 0, 1);
+  will-change: transform;
+}
+
+.polaroid-frame:hover {
+  transform: translateY(-5px) scale(1.03) !important;
+  box-shadow: 
+    0 20px 35px -5px rgba(45, 8, 16, 0.26),
+    0 8px 18px rgba(212, 175, 55, 0.32),
+    0 0 20px rgba(212, 175, 55, 0.2);
+}
+
+/* Authentic Washi Tape Detail */
+.washi-tape {
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1deg);
+  height: 14px;
+  width: 44px;
+  background: rgba(248, 237, 204, 0.82);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  backdrop-filter: blur(2px);
+  border-radius: 1px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.washi-tape-rose {
+  background: rgba(250, 226, 231, 0.85);
+  border-color: rgba(220, 114, 130, 0.45);
+}
+
+.washi-tape-gold {
+  background: rgba(245, 230, 179, 0.88);
+  border-color: rgba(212, 175, 55, 0.55);
+}
+
+/* Stacking Context & Zero-Overlap Layers */
+.polaroid-bg-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.polaroid-interactive-item {
+  pointer-events: auto;
+}
+
+.polaroid-content-layer {
+  position: relative;
+  z-index: 10;
+}
+
+.polaroid-nav-layer {
+  z-index: 30;
+}
+
+.polaroid-lightbox-layer {
+  z-index: 100;
+}
+
+/* Hanging Twine String & Fairy Light Styling */
+.hanging-twine {
+  width: 1.5px;
+  background: linear-gradient(to bottom, rgba(197, 160, 89, 0.9), rgba(184, 134, 11, 0.7) 40%, rgba(139, 90, 43, 0.75));
+  box-shadow: 0 0 3px rgba(212, 175, 55, 0.35);
+}
+
+/* Realistic Wooden Clothespin / Peg */
+.wooden-clothespin {
+  position: relative;
+  width: 10px;
+  height: 26px;
+  background: linear-gradient(to right, #B8860B, #DEB887 35%, #F5DEB3 55%, #8B5A2B);
+  border-radius: 2px 2px 1px 1px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+  border: 0.5px solid rgba(110, 68, 32, 0.5);
+  z-index: 25;
+}
+
+.wooden-clothespin::before {
+  content: '';
+  position: absolute;
+  top: 9px;
+  left: -2px;
+  right: -2px;
+  height: 4px;
+  background: linear-gradient(to right, #9E9E9E, #FFF9C4, #757575);
+  border-radius: 1px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+.wooden-clothespin::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 12px;
+  background: rgba(90, 45, 15, 0.75);
+}
+
+/* Authentic Hanging Sway Animations (Anchored at Top Center) */
+@keyframes hangSway1 {
+  0%, 100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(-1.5deg);
+  }
+}
+
+@keyframes hangSway2 {
+  0%, 100% {
+    transform: rotate(5.5deg);
+  }
+  50% {
+    transform: rotate(1deg);
+  }
+}
+
+@keyframes hangSway3 {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+@keyframes hangSway4 {
+  0%, 100% {
+    transform: rotate(6.5deg);
+  }
+  50% {
+    transform: rotate(-0.5deg);
+  }
+}
+
+@keyframes hangSway5 {
+  0%, 100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(-1deg);
+  }
+}
+
+@keyframes hangSway6 {
+  0%, 100% {
+    transform: rotate(4deg);
+  }
+  50% {
+    transform: rotate(-3.5deg);
+  }
+}
+
+.animate-hang-1 {
+  transform-origin: top center;
+  animation: hangSway1 6s ease-in-out infinite;
+}
+
+.animate-hang-2 {
+  transform-origin: top center;
+  animation: hangSway2 7.2s ease-in-out infinite 0.7s;
+}
+
+.animate-hang-3 {
+  transform-origin: top center;
+  animation: hangSway3 5.8s ease-in-out infinite 1.2s;
+}
+
+.animate-hang-4 {
+  transform-origin: top center;
+  animation: hangSway4 6.8s ease-in-out infinite 0.4s;
+}
+
+.animate-hang-5 {
+  transform-origin: top center;
+  animation: hangSway5 8s ease-in-out infinite 1.8s;
+}
+
+.animate-hang-6 {
+  transform-origin: top center;
+  animation: hangSway6 6.4s ease-in-out infinite 1s;
+}
+
+/* Gentle Floating Animations */
+@keyframes floatScrapbook1 {
+  0%, 100% {
+    transform: translateY(0px) rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(-2deg);
+  }
+}
+
+@keyframes floatScrapbook2 {
+  0%, 100% {
+    transform: translateY(0px) rotate(4deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(5.5deg);
+  }
+}
+
+@keyframes floatScrapbook3 {
+  0%, 100% {
+    transform: translateY(0px) rotate(3deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1.5deg);
+  }
+}
+
+@keyframes floatScrapbook4 {
+  0%, 100% {
+    transform: translateY(0px) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(-4.5deg);
+  }
+}
+
+@keyframes floatScrapbook5 {
+  0%, 100% {
+    transform: translateY(0px) rotate(5deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(3deg);
+  }
+}
+
+.animate-scrapbook-1 {
+  animation: floatScrapbook1 7s ease-in-out infinite;
+}
+
+.animate-scrapbook-2 {
+  animation: floatScrapbook2 8s ease-in-out infinite 1s;
+}
+
+.animate-scrapbook-3 {
+  animation: floatScrapbook3 6.5s ease-in-out infinite 0.5s;
+}
+
+.animate-scrapbook-4 {
+  animation: floatScrapbook4 7.5s ease-in-out infinite 1.8s;
+}
+
+.animate-scrapbook-5 {
+  animation: floatScrapbook5 6s ease-in-out infinite 2.5s;
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-scrapbook-1,
+  .animate-scrapbook-2,
+  .animate-scrapbook-3,
+  .animate-scrapbook-4,
+  .animate-scrapbook-5,
+  .polaroid-frame {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#F5E6B3"/>
+      <stop offset="50%" stopColor="#D4AF37"/>
+      <stop offset="100%" stopColor="#8C6D1F"/>
+    </linearGradient>
+    <radialGradient id="burgundyBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stopColor="#550A14"/>
+      <stop offset="100%" stopColor="#240306"/>
+    </radialGradient>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="url(#burgundyBg)" stroke="url(#goldGrad)" strokeWidth="3"/>
+  <circle cx="50" cy="50" r="42" fill="none" stroke="url(#goldGrad)" strokeWidth="1" strokeDasharray="2,2"/>
+  <path d="M50 15 C 65 30, 75 40, 75 55 C 75 70, 60 82, 50 82 C 40 82, 25 70, 25 55 C 25 40, 35 30, 50 15 Z" fill="none" stroke="url(#goldGrad)" strokeWidth="2"/>
+  <text x="50" y="58" fontFamily="'Cinzel', serif" fontSize="26" fontWeight="bold" fill="url(#goldGrad)" textAnchor="middle">FF</text>
+  <circle cx="50" cy="22" r="2.5" fill="url(#goldGrad)"/>
+</svg>
